@@ -159,6 +159,12 @@ body{font-size:15px}
 .C .ri b{font-size:15px}
 .C .items .y,.C .items .o,.C .courses li{font-size:15px}
 .C main p,.C ol.pubs li,.C .items li>div{text-align:justify;text-justify:inter-character}
+
+/* v13: date column hugs its content */
+.C .items{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:18px}
+.C .items li{display:contents}
+.C .items li>*{padding:4px 0}
+@media(max-width:520px){.C .items{grid-template-columns:1fr}.C .items li>div{padding-top:0;padding-bottom:8px}}
 </style>
 </head>
 <body>
@@ -182,7 +188,7 @@ body{font-size:15px}
 <div class="id">
 <img class="photo" src="photo.jpg" alt="許祖維 Tsu-Wei Hsu">
 <h1><span class="z"><b>許</b>祖維</span><span class="e"><b>Tsu-Wei</b> Hsu</span></h1>
-<p class="sub2"><span class="z">馬偕醫護管理專科學校<br>智慧科技與長期照顧科　專任講師<br>國立臺灣大學社會工作學系　博士候選人</span><span class="e">Full-time Lecturer, Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management<br>PhD Candidate, Department of Social Work, National Taiwan University</span></p>
+<p class="sub2"><span class="z">馬偕醫護管理專科學校<br>智慧科技長期照顧科　專任講師<br>國立臺灣大學社會工作學系　博士候選人</span><span class="e">Full-time Lecturer, Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management<br>PhD Candidate, Department of Social Work, National Taiwan University</span></p>
 <ul class="tags tagA">
 <li><span class="z">健康照顧 AI / UX 行為研究</span><span class="e">AI &amp; UX in health care</span></li>
 <li><span class="z">疾病創傷、失落與悲傷議題研究</span><span class="e">Illness trauma, loss and grief</span></li>
@@ -248,8 +254,8 @@ body{font-size:15px}
 
 <section id="exp"><h2><span class="z">經歷</span><span class="e">Experience</span></h2><div class="body">
 <ul class="items">
-<li><span class="y"><span class="z">2023.08–迄今</span><span class="e">2023.08–present</span></span><div><span class="z">專任講師（教育部部定講師，講字第153572號）</span><span class="e">Full-time Lecturer (MOE certified, No. 153572)</span><div class="o"><span class="z">馬偕醫護管理專科學校　智慧科技與長期照顧科</span><span class="e">Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management</span></div></div></li>
-<li><span class="y">2022.08–2023.07</span><div><span class="z">講師級專業技術人員</span><span class="e">Professional and Technical Staff (Lecturer level)</span><div class="o"><span class="z">馬偕醫護管理專科學校　智慧科技與長期照顧科</span><span class="e">Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management</span></div></div></li>
+<li><span class="y"><span class="z">2023.08–迄今</span><span class="e">2023.08–present</span></span><div><span class="z">專任講師（教育部部定講師，講字第153572號）</span><span class="e">Full-time Lecturer (MOE certified, No. 153572)</span><div class="o"><span class="z">馬偕醫護管理專科學校　智慧科技長期照顧科</span><span class="e">Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management</span></div></div></li>
+<li><span class="y">2022.08–2023.07</span><div><span class="z">講師級專業技術人員</span><span class="e">Professional and Technical Staff (Lecturer level)</span><div class="o"><span class="z">馬偕醫護管理專科學校　智慧科技長期照顧科</span><span class="e">Department of Intelligent Technology and Long-Term Care, MacKay Junior College of Medicine, Nursing and Management</span></div></div></li>
 <li><span class="y">2021.12–2022.06</span><div><span class="z">高級社會工作師</span><span class="e">Senior Social Worker</span><div class="o"><span class="z">中國醫藥大學附設醫院　社會工作室</span><span class="e">Social Work Office, China Medical University Hospital</span></div></div></li>
 <li><span class="y">2011.04–2021.09</span><div><span class="z">註冊新加坡高級醫務社會工作師（RSW-1679）／督導</span><span class="e">Registered Senior Medical Social Worker, Singapore (RSW-1679) / Supervisor</span><div class="o"><span class="z">新加坡國立大學醫院　醫務社工部</span><span class="e">National University Hospital Singapore</span></div></div></li>
 <li><span class="y">2007.08–2011.02</span><div><span class="z">社會工作師</span><span class="e">Social Worker</span><div class="o"><span class="z">馬偕紀念醫院台北院區　臨床社工課</span><span class="e">Clinical Social Work Section, MacKay Memorial Hospital, Taipei</span></div></div></li>
